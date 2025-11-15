@@ -1,0 +1,106 @@
+body {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #1e293b;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+  width: 500px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #cbd5e1;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+input[type="text"],
+input[type="date"] {
+  flex: 1;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.add-btn {
+  background-color: #6366f1;
+  color: white;
+  font-size: 1.2rem;
+}
+
+.add-btn:hover {
+  background-color: #4f46e5;
+}
+
+.filter-btn,
+.delete-all-btn {
+  background-color: #334155;
+  color: #e2e8f0;
+  margin-bottom: 1rem;
+}
+
+.delete-all-btn {
+  float: right;
+  background-color: #6366f1;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th,
+td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #334155;
+}
+
+th {
+  color: #94a3b8;
+}
+
+.no-task {
+  text-align: center;
+  padding: 1rem;
+  color: #64748b;
+}
+
+.action-btn {
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.action-btn:hover {
+  background-color: #4f46e5;
+}
